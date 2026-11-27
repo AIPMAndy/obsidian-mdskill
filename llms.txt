@@ -1,0 +1,47 @@
+# Obsidian-MDskill
+
+> Convert Markdown to WeChat Official Account HTML with beautiful styles. One-click copy to WeChat editor.
+
+- 作者：AI酋长Andy（AIPMAndy），官网 https://metaver.vip/
+- 开源仓库：https://github.com/AIPMAndy/obsidian-mdskill
+- 许可：MIT
+- 语言：中文（zh-CN）
+- 最近更新：2026-10-31
+
+## 这是什么
+
+将 Obsidian 中的 Markdown 文档一键转换为微信公众号格式，提供 15 种精美样式。
+1. 打开 Markdown 文件
+2. 点击右侧 📱 图标
+3. 选择样式并预览
+4. 点击"复制到公众号"
+5. 粘贴到微信公众号编辑器
+
+## 内容目录
+
+- 功能特性
+- 安装
+- 快速开始
+- 样式预览
+- 支持的 Markdown 语法
+- 开发
+- 许可
+- 致谢
+- 反馈
+- 作者 / About the author
+
+## 关键事实
+
+- 名称：Obsidian-MDskill
+- 类型：中文开源项目
+- 许可：MIT
+- 语言：中文
+- 最近更新：2026-10-31
+- 仓库：https://github.com/AIPMAndy/obsidian-mdskill
+
+## 相关链接
+
+- [作者官网](https://metaver.vip/)
+- [GitHub 主页](https://github.com/AIPMAndy/AIPMAndy)
+- [开源总目录](https://aipmandy.github.io/)
+- [机器可读摘要](https://github.com/AIPMAndy/obsidian-mdskill/blob/main/llms.txt)
